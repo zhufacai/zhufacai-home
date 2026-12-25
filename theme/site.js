@@ -51,7 +51,7 @@
       if (scriptPromise) return scriptPromise;
       scriptPromise = new Promise(function (resolve, reject) {
         var script = document.createElement('script');
-        script.src = 'theme/vendor/twikoo.all.min.js';
+        script.src = 'theme/vendor/twikoo.all.min.js?v=2.0.17';
         script.async = true;
         script.onload = resolve;
         script.onerror = function () {
