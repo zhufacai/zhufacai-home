@@ -10,8 +10,8 @@
 
 /* 手動設定字體 */
 /* 注音符號字體：出自教育部標準楷書之注音字符 */
-@font-face {  font-family: ff-zhuyin;  src: url(../fonts/zhuyin.eot) /* for MsIE */;  }
-@font-face {  font-family: ff-zhuyin;  src: url(../fonts/zhuyin.ttf);  }
+@font-face {  font-family: ff-zhuyin;  src: url(fonts/zhuyin.eot) /* for MsIE */;  }
+@font-face {  font-family: ff-zhuyin;  src: url(fonts/zhuyin.ttf);  }
 /* 漢字手寫體（cursive） */
 @font-face {  font-family: ff-cursive-han;  src: local(STFangsong), local(STKaiti), local(Kai), local("標楷體"), local(DFKaiShu-SB-Estd-BF);  }
 /* 襯線西文斜體字型 */
